@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-label="Inverted pyramid of trust layers, cheapest at the wide top: codebase (good API design, architecture, refactoring); static analysis (lints, types, compilers, tests, CI); verification (formal, runtime); prose (rules, skills, AGENTS.md); human review at the narrow bottom. Cost rises going down; prose and human review are hella expensive."><style>
+.svg-em{fill:#00a86b}.svg-pk{fill:#ffd6e0}.svg-pk-t{fill:#7a2140}.svg-paper{fill:#ffffff}
+.svg-line{stroke:#0b0b0b;fill:none;stroke-width:2.5}.svg-dash{stroke:#0b0b0b;fill:none;stroke-width:2;stroke-dasharray:6 5}
+.svg-t{fill:#0b0b0b;font:600 15px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-tb{fill:#0b0b0b;font:800 17px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-ts{fill:#0b0b0b;font:400 13px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-dark{fill:#04140d}.svg-pk-t.svg-tb,.svg-pk-t.svg-ts,.svg-pk-t.svg-t{fill:#7a2140}.svg-dark.svg-tb,.svg-dark.svg-ts,.svg-dark.svg-t{fill:#04140d}
+</style><rect x="-10" y="-10" width="780" height="400" fill="#ffffff"/>
+      <defs><marker id="ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker></defs>
+      <polygon points="20,20 580,20 534,88 66,88" class="svg-em" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="300" y="50" text-anchor="middle" class="svg-tb svg-dark">codebase</text>
+      <text x="300" y="72" text-anchor="middle" class="svg-ts svg-dark">good API design, architecture, refactoring</text>
+      <polygon points="66,88 534,88 488,156 112,156" class="svg-em" stroke="#0b0b0b" stroke-width="2.5" opacity=".85"/>
+      <text x="300" y="118" text-anchor="middle" class="svg-tb svg-dark">static analysis</text>
+      <text x="300" y="140" text-anchor="middle" class="svg-ts svg-dark">lints, types, compilers, tests, CI</text>
+      <polygon points="112,156 488,156 442,224 158,224" class="svg-em" stroke="#0b0b0b" stroke-width="2.5" opacity=".7"/>
+      <text x="300" y="186" text-anchor="middle" class="svg-tb svg-dark">verification</text>
+      <text x="300" y="208" text-anchor="middle" class="svg-ts svg-dark">formal, runtime</text>
+      <polygon points="158,224 442,224 396,292 204,292" class="svg-pk" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="300" y="254" text-anchor="middle" class="svg-tb svg-pk-t">prose</text>
+      <text x="300" y="276" text-anchor="middle" class="svg-ts svg-pk-t">rules, skills, AGENTS.md</text>
+      <polygon points="204,292 396,292 350,360 250,360" class="svg-pk" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="300" y="332" text-anchor="middle" class="svg-tb svg-pk-t">human review</text>
+      <path d="M620 30 V350" class="svg-line" marker-end="url(#ah3)"/>
+      <text x="636" y="60" class="svg-t">cheap</text>
+      <text x="636" y="330" class="svg-t">cost ↑</text>
+      <text x="636" y="270" class="svg-ts">"hella</text>
+      <text x="636" y="288" class="svg-ts">expensive"</text>
+      <text x="486" y="236" class="svg-t">push each</text>
+      <text x="486" y="254" class="svg-t">correction up</text>
+      <path d="M520 300 V266" class="svg-line"/>
+      <path d="M520 226 V170" class="svg-line" marker-end="url(#ah3)"/>
+    </svg>

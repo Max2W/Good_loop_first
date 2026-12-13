@@ -1,0 +1,22 @@
+Always use ruff formatting	static
+Never leave print statements	static
+Don't use wildcard imports	static
+Add type hints	static
+Never commit FASTQ or BAM	static
+Never commit API keys	static
+Never hard-code absolute paths	codebase
+Always load the reference through	codebase
+Always use hg38	codebase
+Always set a random seed	codebase
+BED output must be 0-based	test
+Breakpoints in the fusion table	test
+Reported fusions must have support	test
+Never report a fusion where both	test
+Make sure read counts are conserved	test
+Count matrices must not	test
+The output TSV header	test
+Ask before deleting	prose
+Prefer simple, readable code	prose
+When unsure which isoform	prose
+Explain statistical choices	prose
+Don't rerun the full cohort	prose

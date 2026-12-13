@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-label="Comparison of feedback speed. Riding a bike: each fall tells you what went wrong, you learn in days. A university course: you find out you didn't learn it at the exam, two to three months later."><style>
+.svg-em{fill:#00a86b}.svg-pk{fill:#ffd6e0}.svg-pk-t{fill:#7a2140}.svg-paper{fill:#ffffff}
+.svg-line{stroke:#0b0b0b;fill:none;stroke-width:2.5}.svg-dash{stroke:#0b0b0b;fill:none;stroke-width:2;stroke-dasharray:6 5}
+.svg-t{fill:#0b0b0b;font:600 15px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-tb{fill:#0b0b0b;font:800 17px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-ts{fill:#0b0b0b;font:400 13px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-dark{fill:#04140d}.svg-pk-t.svg-tb,.svg-pk-t.svg-ts,.svg-pk-t.svg-t{fill:#7a2140}.svg-dark.svg-tb,.svg-dark.svg-ts,.svg-dark.svg-t{fill:#04140d}
+</style><rect x="-10" y="-10" width="780" height="210" fill="#ffffff"/>
+      <text x="10" y="30" class="svg-tb">Riding a bike 騎腳踏車</text>
+      <rect x="10" y="42" width="60" height="40" class="svg-em" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="82" y="68" class="svg-t">days · each fall tells you what went wrong</text>
+      <text x="10" y="120" class="svg-tb">A university course 大學課程</text>
+      <rect x="10" y="132" width="600" height="40" class="svg-pk" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="22" y="158" class="svg-t svg-pk-t">2 to 3 months · you only find out at the exam</text>
+    </svg>

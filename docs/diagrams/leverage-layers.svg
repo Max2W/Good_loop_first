@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Layer diagram from Lauren Tan's tweet. Language designer, library maintainer, framework author stacked at the top, each using things from the layer above; software engineers need to move up here. Below, product engineer and consumer with taste are merging because anyone can build."><style>
+.svg-em{fill:#00a86b}.svg-pk{fill:#ffd6e0}.svg-pk-t{fill:#7a2140}.svg-paper{fill:#ffffff}
+.svg-line{stroke:#0b0b0b;fill:none;stroke-width:2.5}.svg-dash{stroke:#0b0b0b;fill:none;stroke-width:2;stroke-dasharray:6 5}
+.svg-t{fill:#0b0b0b;font:600 15px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-tb{fill:#0b0b0b;font:800 17px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-ts{fill:#0b0b0b;font:400 13px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-dark{fill:#04140d}.svg-pk-t.svg-tb,.svg-pk-t.svg-ts,.svg-pk-t.svg-t{fill:#7a2140}.svg-dark.svg-tb,.svg-dark.svg-ts,.svg-dark.svg-t{fill:#04140d}
+</style><rect x="-10" y="-10" width="740" height="350" fill="#ffffff"/>
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker></defs>
+      <rect x="40" y="20" width="300" height="52" class="svg-em" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="190" y="52" text-anchor="middle" class="svg-tb svg-dark">language designer</text>
+      <rect x="40" y="100" width="300" height="52" class="svg-em" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="190" y="132" text-anchor="middle" class="svg-tb svg-dark">library maintainer</text>
+      <rect x="40" y="180" width="300" height="52" class="svg-em" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="190" y="212" text-anchor="middle" class="svg-tb svg-dark">framework author</text>
+      <path d="M190 100 V76" class="svg-line" marker-end="url(#ah)"/>
+      <path d="M190 180 V156" class="svg-line" marker-end="url(#ah)"/>
+      <text x="200" y="92" class="svg-ts">uses stuff from</text>
+      <text x="200" y="172" class="svg-ts">uses stuff from</text>
+      <rect x="40" y="262" width="140" height="48" class="svg-paper" stroke="#0b0b0b" stroke-dasharray="6 5" stroke-width="2"/>
+      <text x="110" y="291" text-anchor="middle" class="svg-t">product engineer</text>
+      <rect x="200" y="262" width="140" height="48" class="svg-paper" stroke="#0b0b0b" stroke-dasharray="6 5" stroke-width="2"/>
+      <text x="270" y="291" text-anchor="middle" class="svg-t">consumer with taste</text>
+      <path d="M190 262 V236" class="svg-dash" marker-end="url(#ah)"/>
+      <rect x="380" y="40" width="300" height="120" class="svg-pk" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="396" y="72" class="svg-tb svg-pk-t">software engineers need to</text>
+      <text x="396" y="96" class="svg-tb svg-pk-t">move up here to have more</text>
+      <text x="396" y="120" class="svg-tb svg-pk-t">leverage / impact</text>
+      <path d="M380 100 H346" class="svg-line" marker-end="url(#ah)"/>
+      <rect x="380" y="250" width="300" height="70" class="svg-paper" stroke="#0b0b0b" stroke-width="2"/>
+      <text x="396" y="280" class="svg-t">anyone can build,</text>
+      <text x="396" y="302" class="svg-t">so these are merging</text>
+    </svg>

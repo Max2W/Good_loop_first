@@ -1,0 +1,10 @@
+{
+  "name": "loop-first",
+  "version": "0.1.0",
+  "description": "Fix the loop before you automate it: push rules into checks, verify outputs with invariants, build fast fixtures, audit loop readiness and eval skills. Tuned for bioinformatics pipelines.",
+  "author": { "name": "Max2W" },
+  "homepage": "https://github.com/Max2W/Good_loop_first",
+  "repository": "https://github.com/Max2W/Good_loop_first",
+  "license": "MIT",
+  "keywords": ["verification", "bioinformatics", "feedback-loop", "evals"]
+}

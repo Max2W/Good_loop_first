@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" role="img" aria-label="Example factory flow. Trigger: a customer email, a Slack message or a fixed daily time. A monitoring bot finds that one in ten users' app crashes. An agent reproduces and fixes it. The on-call engineer reviews the pull request."><style>
+.svg-em{fill:#00a86b}.svg-pk{fill:#ffd6e0}.svg-pk-t{fill:#7a2140}.svg-paper{fill:#ffffff}
+.svg-line{stroke:#0b0b0b;fill:none;stroke-width:2.5}.svg-dash{stroke:#0b0b0b;fill:none;stroke-width:2;stroke-dasharray:6 5}
+.svg-t{fill:#0b0b0b;font:600 15px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-tb{fill:#0b0b0b;font:800 17px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-ts{fill:#0b0b0b;font:400 13px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-dark{fill:#04140d}.svg-pk-t.svg-tb,.svg-pk-t.svg-ts,.svg-pk-t.svg-t{fill:#7a2140}.svg-dark.svg-tb,.svg-dark.svg-ts,.svg-dark.svg-t{fill:#04140d}
+</style><rect x="-10" y="-10" width="780" height="220" fill="#ffffff"/>
+      <defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker></defs>
+      <rect x="10" y="40" width="160" height="120" class="svg-pk" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="90" y="68" text-anchor="middle" class="svg-tb svg-pk-t">Trigger 觸發</text>
+      <text x="90" y="96" text-anchor="middle" class="svg-ts svg-pk-t">customer email</text>
+      <text x="90" y="116" text-anchor="middle" class="svg-ts svg-pk-t">Slack message</text>
+      <text x="90" y="136" text-anchor="middle" class="svg-ts svg-pk-t">fixed time each day</text>
+      <rect x="205" y="40" width="160" height="120" class="svg-paper" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="285" y="68" text-anchor="middle" class="svg-tb">Monitor bot</text>
+      <text x="285" y="96" text-anchor="middle" class="svg-ts">finds: app crashes</text>
+      <text x="285" y="116" text-anchor="middle" class="svg-ts">for 1 in 10 users</text>
+      <rect x="400" y="40" width="160" height="120" class="svg-em" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="480" y="68" text-anchor="middle" class="svg-tb svg-dark">Agent</text>
+      <text x="480" y="96" text-anchor="middle" class="svg-ts svg-dark">reproduces it</text>
+      <text x="480" y="116" text-anchor="middle" class="svg-ts svg-dark">and fixes it</text>
+      <rect x="595" y="40" width="155" height="120" class="svg-paper" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="672" y="68" text-anchor="middle" class="svg-tb">On-call</text>
+      <text x="672" y="96" text-anchor="middle" class="svg-ts">engineer reviews</text>
+      <text x="672" y="116" text-anchor="middle" class="svg-ts">the PR</text>
+      <path d="M170 100 H199" class="svg-line" marker-end="url(#ah2)"/>
+      <path d="M365 100 H394" class="svg-line" marker-end="url(#ah2)"/>
+      <path d="M560 100 H589" class="svg-line" marker-end="url(#ah2)"/>
+      <text x="10" y="24" class="svg-t">trigger</text>
+      <text x="205" y="24" class="svg-t">the loop (only safe to automate once it's high trust)</text>
+      <path d="M205 30 H750" class="svg-line"/>
+    </svg>

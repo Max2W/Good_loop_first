@@ -1,0 +1,442 @@
+{
+  "mutation": {
+    "7": {
+      "clean": {
+        "baseline": false,
+        "invariants": false,
+        "truth": false,
+        "first_invariant_error": ""
+      },
+      "swap_partners": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "no_self_filter": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: self-fusion G0003--G0003"
+      },
+      "support_off_by_one": {
+        "baseline": false,
+        "invariants": false,
+        "truth": false,
+        "first_invariant_error": ""
+      },
+      "genome_offset": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: pos5=8821402 beyond chr4 length 3000000"
+      },
+      "no_dedup": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 7: duplicate fusion ('G0144', 'G0015', 'chr4', '1321402', 'chr1', '796216')"
+      },
+      "no_min_support": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "drop_last_read": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 2: reads_in 50000 != sum of ['fusion_reported', 'fusion_filtered', 'normal', 'unassigned'] = 49999"
+      },
+      "nan_frac": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 2: column 'frac' is nan"
+      },
+      "zero_based_pos": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "chr_strip": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: contig '1' not in genome sizes"
+      }
+    },
+    "11": {
+      "clean": {
+        "baseline": false,
+        "invariants": false,
+        "truth": false,
+        "first_invariant_error": ""
+      },
+      "swap_partners": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "no_self_filter": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: self-fusion G0225--G0225"
+      },
+      "support_off_by_one": {
+        "baseline": false,
+        "invariants": false,
+        "truth": false,
+        "first_invariant_error": ""
+      },
+      "genome_offset": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: pos5=7683275 beyond chr4 length 3000000"
+      },
+      "no_dedup": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 5: duplicate fusion ('G0117', 'G0051', 'chr3', '2150310', 'chr2', '835303')"
+      },
+      "no_min_support": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "drop_last_read": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 2: reads_in 50000 != sum of ['fusion_reported', 'fusion_filtered', 'normal', 'unassigned'] = 49999"
+      },
+      "nan_frac": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 2: column 'frac' is nan"
+      },
+      "zero_based_pos": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "chr_strip": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: contig '5' not in genome sizes"
+      }
+    },
+    "23": {
+      "clean": {
+        "baseline": false,
+        "invariants": false,
+        "truth": false,
+        "first_invariant_error": ""
+      },
+      "swap_partners": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "no_self_filter": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: self-fusion G0045--G0045"
+      },
+      "support_off_by_one": {
+        "baseline": false,
+        "invariants": false,
+        "truth": false,
+        "first_invariant_error": ""
+      },
+      "genome_offset": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: pos5=9617089 beyond chr4 length 3000000"
+      },
+      "no_dedup": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 7: duplicate fusion ('G0155', 'G0017', 'chr4', '2117089', 'chr1', '986731')"
+      },
+      "no_min_support": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "drop_last_read": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 2: reads_in 50000 != sum of ['fusion_reported', 'fusion_filtered', 'normal', 'unassigned'] = 49999"
+      },
+      "nan_frac": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 2: column 'frac' is nan"
+      },
+      "zero_based_pos": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "chr_strip": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: contig '1' not in genome sizes"
+      }
+    }
+  },
+  "fast_feedback": {
+    "full_reads": 400000,
+    "fixture_reads": 4056,
+    "full_seconds": 1.27,
+    "fixture_seconds": 0.035,
+    "make_fixture_seconds": 0.26,
+    "speedup": 36.8,
+    "fixture_deterministic": true,
+    "same_verdicts_as_full": {
+      "clean": true,
+      "swap_partners": true,
+      "no_self_filter": true,
+      "support_off_by_one": true,
+      "genome_offset": true,
+      "no_dedup": true,
+      "no_min_support": true,
+      "drop_last_read": true,
+      "nan_frac": true,
+      "zero_based_pos": true,
+      "chr_strip": true
+    },
+    "fixture_matrix": {
+      "clean": {
+        "baseline": false,
+        "invariants": false,
+        "truth": false,
+        "first_invariant_error": ""
+      },
+      "swap_partners": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "no_self_filter": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 8: self-fusion G0090--G0090"
+      },
+      "support_off_by_one": {
+        "baseline": false,
+        "invariants": false,
+        "truth": false,
+        "first_invariant_error": ""
+      },
+      "genome_offset": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: pos5=8821402 beyond chr4 length 3000000"
+      },
+      "no_dedup": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 7: duplicate fusion ('G0144', 'G0015', 'chr4', '1321402', 'chr1', '796216')"
+      },
+      "no_min_support": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "drop_last_read": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 2: reads_in 4056 != sum of ['fusion_reported', 'fusion_filtered', 'normal', 'unassigned'] = 4055"
+      },
+      "nan_frac": {
+        "baseline": false,
+        "invariants": true,
+        "truth": false,
+        "first_invariant_error": "error: line 2: column 'frac' is nan"
+      },
+      "zero_based_pos": {
+        "baseline": false,
+        "invariants": false,
+        "truth": true,
+        "first_invariant_error": ""
+      },
+      "chr_strip": {
+        "baseline": false,
+        "invariants": true,
+        "truth": true,
+        "first_invariant_error": "error: line 2: contig '1' not in genome sizes"
+      }
+    }
+  },
+  "loop_audit": {
+    "bare_scripts": {
+      "expected": "low-trust",
+      "got": "low-trust",
+      "next_fixes": [
+        "Make a small fixture (tests/data, <5 MB) so a full check runs in seconds: fast-feedback skill.",
+        "Add at least one end-to-end test that runs the pipeline on the fixture and checks a known answer.",
+        "Check outputs with invariants (coordinates, self-fusions, read conservation): verify-before-done skill."
+      ]
+    },
+    "tests_only": {
+      "expected": "low-trust",
+      "got": "low-trust",
+      "next_fixes": [
+        "Make a small fixture (tests/data, <5 MB) so a full check runs in seconds: fast-feedback skill.",
+        "Check outputs with invariants (coordinates, self-fusions, read conservation): verify-before-done skill.",
+        "Add a `make quick` (or `test`) target so humans and agents run the same one command."
+      ]
+    },
+    "full_loop": {
+      "expected": "factory-ready",
+      "got": "factory-ready",
+      "next_fixes": []
+    }
+  },
+  "pyramid_audit": {
+    "rules": 22,
+    "found": 19,
+    "layer_agrees": 18,
+    "rows": [
+      {
+        "rule": "Always use ruff formatting",
+        "label": "static",
+        "got": "static"
+      },
+      {
+        "rule": "Never leave print statements",
+        "label": "static",
+        "got": "static"
+      },
+      {
+        "rule": "Don't use wildcard imports",
+        "label": "static",
+        "got": "static"
+      },
+      {
+        "rule": "Add type hints",
+        "label": "static",
+        "got": null
+      },
+      {
+        "rule": "Never commit FASTQ or BAM",
+        "label": "static",
+        "got": "static"
+      },
+      {
+        "rule": "Never commit API keys",
+        "label": "static",
+        "got": "static"
+      },
+      {
+        "rule": "Never hard-code absolute paths",
+        "label": "codebase",
+        "got": "codebase"
+      },
+      {
+        "rule": "Always load the reference through",
+        "label": "codebase",
+        "got": "codebase"
+      },
+      {
+        "rule": "Always use hg38",
+        "label": "codebase",
+        "got": "codebase"
+      },
+      {
+        "rule": "Always set a random seed",
+        "label": "codebase",
+        "got": "codebase"
+      },
+      {
+        "rule": "BED output must be 0-based",
+        "label": "test",
+        "got": "test"
+      },
+      {
+        "rule": "Breakpoints in the fusion table",
+        "label": "test",
+        "got": "test"
+      },
+      {
+        "rule": "Reported fusions must have support",
+        "label": "test",
+        "got": "test"
+      },
+      {
+        "rule": "Never report a fusion where both",
+        "label": "test",
+        "got": "prose"
+      },
+      {
+        "rule": "Make sure read counts are conserved",
+        "label": "test",
+        "got": "test"
+      },
+      {
+        "rule": "Count matrices must not",
+        "label": "test",
+        "got": "test"
+      },
+      {
+        "rule": "The output TSV header",
+        "label": "test",
+        "got": "test"
+      },
+      {
+        "rule": "Ask before deleting",
+        "label": "prose",
+        "got": null
+      },
+      {
+        "rule": "Prefer simple, readable code",
+        "label": "prose",
+        "got": "prose"
+      },
+      {
+        "rule": "When unsure which isoform",
+        "label": "prose",
+        "got": "prose"
+      },
+      {
+        "rule": "Explain statistical choices",
+        "label": "prose",
+        "got": null
+      },
+      {
+        "rule": "Don't rerun the full cohort",
+        "label": "prose",
+        "got": "prose"
+      }
+    ],
+    "claude_md_tokens_est": 325
+  },
+  "plugin_description_tokens_est": 369
+}

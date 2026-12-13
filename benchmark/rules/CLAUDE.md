@@ -1,0 +1,24 @@
+# Lab pipeline notes for Claude
+
+- Always use ruff formatting and keep lines under 100 characters.
+- Never leave print statements in library code; use the logging module.
+- Don't use wildcard imports.
+- Add type hints to every public function.
+- Never commit FASTQ or BAM files to git.
+- Never commit API keys or tokens.
+- Never hard-code absolute paths to /data/lab; read them from config.yaml.
+- Always load the reference through load_reference() instead of opening the FASTA directly.
+- Always use hg38 coordinates unless the user says otherwise.
+- Always set a random seed when downsampling reads.
+- BED output must be 0-based and half-open.
+- Breakpoints in the fusion table must be 1-based.
+- Reported fusions must have support of at least 2 reads.
+- Never report a fusion where both partners are the same gene.
+- Make sure read counts are conserved after demultiplexing.
+- Count matrices must not contain negative values or NaN.
+- The output TSV header must keep the same column order as the spec.
+- Ask before deleting anything under raw_data/.
+- Prefer simple, readable code over clever one-liners.
+- When unsure which isoform the user means, ask instead of guessing.
+- Explain statistical choices in plain words in the notebook.
+- Don't rerun the full cohort until the small fixture passes.

@@ -1,0 +1,16 @@
+{
+  "name": "good-loop-first",
+  "owner": { "name": "Max2W" },
+  "metadata": {
+    "description": "Claude Code skills for making an agent's loop trustworthy before you automate it."
+  },
+  "plugins": [
+    {
+      "name": "loop-first",
+      "source": "./loop-first",
+      "description": "Fix the loop before you automate it: invariant checks, fast fixtures, rule audits, loop-readiness audits and skill evals. Tuned for bioinformatics pipelines.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

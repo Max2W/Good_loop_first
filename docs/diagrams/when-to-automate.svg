@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" role="img" aria-label="When to automate: first the product has users, then feedback piles up beyond what you can handle, only then automate."><style>
+.svg-em{fill:#00a86b}.svg-pk{fill:#ffd6e0}.svg-pk-t{fill:#7a2140}.svg-paper{fill:#ffffff}
+.svg-line{stroke:#0b0b0b;fill:none;stroke-width:2.5}.svg-dash{stroke:#0b0b0b;fill:none;stroke-width:2;stroke-dasharray:6 5}
+.svg-t{fill:#0b0b0b;font:600 15px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-tb{fill:#0b0b0b;font:800 17px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-ts{fill:#0b0b0b;font:400 13px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+.svg-dark{fill:#04140d}.svg-pk-t.svg-tb,.svg-pk-t.svg-ts,.svg-pk-t.svg-t{fill:#7a2140}.svg-dark.svg-tb,.svg-dark.svg-ts,.svg-dark.svg-t{fill:#04140d}
+</style><rect x="-10" y="-10" width="780" height="170" fill="#ffffff"/>
+      <defs><marker id="ah5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker></defs>
+      <rect x="10" y="30" width="220" height="90" class="svg-paper" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="120" y="70" text-anchor="middle" class="svg-tb">1. People use it</text>
+      <text x="120" y="94" text-anchor="middle" class="svg-ts">產品有人用</text>
+      <rect x="270" y="30" width="220" height="90" class="svg-pk" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="380" y="62" text-anchor="middle" class="svg-tb svg-pk-t">2. Feedback piles up</text>
+      <text x="380" y="84" text-anchor="middle" class="svg-ts svg-pk-t">faster than you can handle</text>
+      <text x="380" y="104" text-anchor="middle" class="svg-ts svg-pk-t">回饋多到忙不過來</text>
+      <rect x="530" y="30" width="220" height="90" class="svg-em" stroke="#0b0b0b" stroke-width="2.5"/>
+      <text x="640" y="70" text-anchor="middle" class="svg-tb svg-dark">3. Then automate</text>
+      <text x="640" y="94" text-anchor="middle" class="svg-ts svg-dark">再自動化</text>
+      <path d="M230 75 H264" class="svg-line" marker-end="url(#ah5)"/>
+      <path d="M490 75 H524" class="svg-line" marker-end="url(#ah5)"/>
+    </svg>
