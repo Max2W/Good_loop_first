@@ -147,6 +147,7 @@ def main() -> int:
 
     # 5. plugin's own description cost
     pc = json.loads(run([PY, str(PYR), str(SK.parent), "--json"]).stdout)
+    results["plugin_skills"] = len(list(SK.glob("*/SKILL.md")))
     results["plugin_description_tokens_est"] = pc["summary"]["skill_description_tokens_est"]
 
     (OUT / "results.json").write_text(json.dumps(results, indent=2))
@@ -196,8 +197,8 @@ def write_md(r: dict) -> None:
           "- Misses: " + "; ".join(f"{x['rule']} (label {x['label']}, got {x['got']})"
                                    for x in pa["rows"] if x["got"] != x["label"]), "",
           "## 5. Context cost", "",
-          f"- The plugin's 5 skill descriptions load about {r['plugin_description_tokens_est']} tokens "
-          "into every conversation (chars/4 estimate).", ""]
+          f"- The plugin's {r['plugin_skills']} skills load about {r['plugin_description_tokens_est']} tokens of descriptions "
+          "into every conversation (chars/4 estimate; manual-only skills cost nothing).", ""]
     (OUT / "results.md").write_text("\n".join(L))
 
 

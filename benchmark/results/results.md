@@ -20,8 +20,8 @@ Totals over 30 bug runs: baseline 0, invariants 18, truth 18, invariants or trut
 
 ## 2. Fast feedback: fixture vs full data
 
-- Full: 400,000 reads, 1.27 s per run.
-- Fixture: 4,056 reads (truth reads forced in), 0.035 s per run, 36.8x faster; built in 0.26 s.
+- Full: 400,000 reads, 1.16 s per run.
+- Fixture: 4,056 reads (truth reads forced in), 0.034 s per run, 33.9x faster; built in 0.23 s.
 - Same seed gives identical fixture: True.
 - Same catch/miss verdict as the full data for 11 of 11 versions (clean + 10 bugs).
 
@@ -38,4 +38,4 @@ Totals over 30 bug runs: baseline 0, invariants 18, truth 18, invariants or trut
 
 ## 5. Context cost
 
-- The plugin's 5 skill descriptions load about 369 tokens into every conversation (chars/4 estimate).
+- The plugin's 6 skills load about 383 tokens of descriptions into every conversation (chars/4 estimate; manual-only skills cost nothing).

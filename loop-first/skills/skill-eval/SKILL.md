@@ -1,6 +1,7 @@
 ---
 name: skill-eval
-description: Check whether a Claude Code skill actually helps by running the same tasks with and without it (agent A works, agent B grades against a rubric), and rerun when the model changes. Use when writing, changing or pruning skills, or deciding whether a skill is worth its context cost.
+description: Check whether a skill or rule file actually helps by running the same tasks with and without it and grading blind. Run by hand with /loop-first:skill-eval.
+disable-model-invocation: true
 ---
 
 # Eval a skill before you keep it
@@ -28,6 +29,35 @@ earn its place, and the only way to know is to measure it.
    the rubric. Report per-item pass rates for A and B, tokens and wall time.
 5. **Decide**: keep the skill if it wins on the rubric by more than run-to-run noise;
    delete it or shorten its description if it doesn't. Rerun when the model changes.
+
+## Evaluating a rule file (CLAUDE.md, AGENTS.md)
+
+Use three arms that differ only in the text: **full** (everything), **lean** (only what these
+tasks need) and **bare** (the minimum). Put each arm's files in a folder and run:
+
+```bash
+bash scripts/ab_run.sh tasks/ results/ --overlay full=arms/full --overlay lean=arms/lean --overlay bare=arms/bare --runs 3
+```
+
+1. **Write the rule for deciding before you run anything**, for example "keep the full set
+   only if it scores at least 2 points higher". Otherwise it's easy to argue for any result.
+2. **Check the transcripts** for which files were opened. A file no run opened is a candidate
+   for deletion. Discard any run that saw another arm's files or the answers.
+3. **Grade blind.** `ablation.py blind` copies the results under random names, without git
+   history or the rule files that would give the arm away. Give the judge only that folder.
+   Prefer scripted checks, and a judge from a different model family if you have one.
+4. **Apply the rule:**
+
+   ```bash
+   python3 scripts/ablation.py blind results/ blinded/ --key key.tsv
+   python3 scripts/ablation.py decide scores.tsv --big full --small lean --margin 2
+   ```
+
+   `scores.tsv` has the columns `arm`, `task`, `run`, `score` and optionally `failed_checks`.
+   With fewer than three runs per task and arm it answers INCONCLUSIVE.
+5. **Turn failures that repeat across runs into a check**, not a new sentence.
+
+Two tasks and three runs only detect large differences. Say so in the report.
 
 Don't install or publish the skill being evaluated as part of this; evaluation runs only
 in temporary folders.

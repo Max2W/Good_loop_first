@@ -89,6 +89,8 @@ def frontmatter_desc(text: str) -> str:
     if not m:
         return ""
     fm = m.group(1)
+    if re.search(r"^disable-model-invocation:\s*true\s*$", fm, re.MULTILINE | re.IGNORECASE):
+        return ""  # manual-only skill: its description is not loaded into context
     name = re.search(r"^name:\s*(.*)$", fm, re.MULTILINE)
     desc = re.search(r"^description:\s*(.*)$", fm, re.MULTILINE)
     return ((name.group(1) if name else "") + " " + (desc.group(1) if desc else "")).strip()

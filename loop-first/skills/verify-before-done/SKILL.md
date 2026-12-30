@@ -1,6 +1,6 @@
 ---
 name: verify-before-done
-description: Before saying a pipeline, script or analysis change is done, run it on a small fixture and check its outputs with invariant checks (BED/GTF/VCF/FASTQ/fusion tables/count matrices, read conservation). Use whenever you changed code that writes genomic or tabular results.
+description: Before saying a change is done, prove it on the real thing. Run pipelines on a small fixture with invariant checks (BED/GTF/VCF/FASTQ/fusion tables/counts, read conservation); drive apps and CLIs the way a user would and keep the evidence. Use whenever you changed code that produces results or that people use.
 ---
 
 # Verify before done
@@ -31,7 +31,30 @@ finds the bug) to the high-trust loop (agent writes, agent verifies, then a huma
    format, such as swapped 5'/3' partners or a missing support filter. If the fixture has a
    truth set (spiked-in fusions, known variants), compare against it. If it has none, say so.
 4. **Only then report.** Say which fixture you ran, which checks passed, and what you could
-   not check. Never write "done" or "works" on the strength of a clean exit alone.
+   not check. Paste or link the evidence: the command and its output, not a summary of it. Never write "done" or "works" on the strength of a clean exit alone.
+
+## When you have changed something people use
+
+For an app, web page or command-line tool, passing tests are not proof either. A "save"
+button can have green tests and an empty favourites list, because the tests never used a
+real record. **Prove it empirically:**
+
+1. Start the real thing and take the user's own path to the feature. Don't call internal
+   functions or test-only endpoints.
+2. Do the action with real-looking data, then look for its effect somewhere else: reload the
+   page, open the list, read the file or the database row.
+3. Keep the evidence: a screenshot before and after, or the terminal output.
+4. Try one case that should fail or be empty.
+
+If the same app will be changed again, write the route down once so the next agent doesn't
+rediscover it: see `references/verification-map.md`.
+
+## Check that the check can fail
+
+A test that passes on broken code proves nothing. For each new test or check, break the
+behaviour on purpose (or run it on the old code), see it fail, then restore the fix and see
+it pass. Be suspicious of tests with no assertion, an empty input, or a mock standing in for
+the very thing being tested.
 
 ## When a check fails
 

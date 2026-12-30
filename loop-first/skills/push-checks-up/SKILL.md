@@ -31,10 +31,29 @@ when nobody loaded the right skill.
      ready-made checks for BED/GTF/VCF/FASTQ/fusion tables/counts.
    - **Prose**: only when the rule needs judgment ("ask before deleting raw data").
 3. Make the change, run it once to show it fails on the old mistake and passes on the fix.
-4. If a prose rule already said the same thing, propose deleting it, since it now costs
-   tokens in every conversation and adds nothing.
+   Write the error message for the next agent: name the thing to use instead.
+   "Use `load_reference()`, not a path to hg38" beats "forbidden path".
+4. If the old mistake is already common in the repo, fail only on new cases.
+5. If a prose rule already said the same thing, propose deleting it, since it now costs
+   tokens in every conversation and adds nothing. Never keep both.
 
 Don't edit the user's CLAUDE.md, CI config or hooks without saying what you're changing.
+
+## Slimming a rule file that has grown too long
+
+Every correction adds a line and nothing ever removes one. To cut it back, work on **one
+folder or file first**, in its own branch, and sort each claim (not each file) into:
+
+| The claim | Do this |
+|---|---|
+| Repeats what the code, types or an existing check already say | Delete it |
+| Could be checked by a machine | Build the check, see it fail on a real violation, then delete the claim |
+| Needs judgment | Keep it, short. If it only matters for some tasks, move it to a skill |
+| Protects data, money, privacy or production | Keep it until a working check replaces it |
+
+Then test what is left with `/loop-first:skill-eval`. Don't assume shorter is better: the
+published measurements disagree with each other. Change only the rules and their
+checks; leave unrelated code alone. Report the size before and after.
 
 ## Auditing existing rules
 
