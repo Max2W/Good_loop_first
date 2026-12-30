@@ -23,6 +23,6 @@ That is 3 tasks x 2 arms x 2 runs = 12 headless `claude -p` runs, each a few min
 
 1. Scripted: `python3 hidden_check.py <final task folder>` (truth match + read conservation).
 2. Rubric: `../../loop-first/skills/skill-eval/rubric.example.md`, scored by a fresh agent that
-   has not seen the skill text, from each transcript JSON.
+   has not seen the skill text, from each transcript (`.jsonl`). `ablation.py blind` hides which arm each result came from.
 3. Compare pass rates, tokens and wall time between arms. Keep the plugin only if the
    with-plugin arm wins on t1/t2 by more than run-to-run noise and doesn't cost much on t3.

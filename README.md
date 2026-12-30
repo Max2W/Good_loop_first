@@ -1,8 +1,8 @@
 # Good loop first
 
-**Fix the loop before you automate it.** A Claude Code plugin, `loop-first`, with five skills that make an agent check its own work, plus a write-up of the ideas behind it and the tests that measured it.
+**Fix the loop before you automate it.** A Claude Code plugin, `loop-first`, with six skills that make an agent agree on the goal and check its own work, plus a write-up of the ideas behind it and the tests that measured it.
 
-The ideas come from a conversation between Matt Palmer and Lauren Tan (@poteto) about "software factories", as summarised in the Semi AI Radar video [先別蓋工廠：AI agent 研發團隊該懂的 Software Factory](https://www.youtube.com/watch?v=1eIWOiI2JzY) (Dec 2026). The skills are tuned for bioinformatics and data-analysis code, but most of them work on any repo.
+The ideas come from a conversation between Matt Palmer and Lauren Tan (@poteto) about "software factories", as summarised in the Semi AI Radar video [先別蓋工廠：AI agent 研發團隊該懂的 Software Factory](https://www.youtube.com/watch?v=1eIWOiI2JzY) (Dec 2026). A second video, on three habits from her open-source skill pack pstack, shaped version 0.2.0 ([notes and fact-check](docs/videos/2026-12-28-three-pstack-habits.md)). The skills are tuned for bioinformatics and data-analysis code, but most of them work on any repo.
 
 <p align="center"><img src="docs/diagrams/three-loops.svg" width="460" alt="Three loops: low trust (agent writes slop, a human verifies), high trust (the agent verifies its own work), factory (an automated trigger starts the high-trust loop)"></p>
 
@@ -37,13 +37,14 @@ The scripts need only Python 3.9+ and its standard library.
 
 | Skill | Idea it comes from | What it makes Claude do |
 |---|---|---|
-| `verify-before-done` | The high-trust loop | Run changed code on a small fixture and check its outputs before saying "done". Ships `bioinvariants.py`, which checks BED, GTF, VCF, FASTQ, fusion-call tables, count matrices and read conservation. |
-| `push-checks-up` | The poteto pyramid | When you correct the same mistake twice, turn the rule into a helper, lint rule, test or CI step instead of another line in `CLAUDE.md`. `pyramid_audit.py` scans rule files and suggests a layer for each rule. |
+| `confirm-goal` | Say the goal back first | Restate the goal and a checkable finish line, find the exact term for a fuzzy request, then work to that line, stopping only for choices that can't be undone. |
+| `verify-before-done` | The high-trust loop | Run changed code on a small fixture, or use the changed app as a user would, and show the evidence before saying "done". Ships `bioinvariants.py`, which checks BED, GTF, VCF, FASTQ, fusion-call tables, count matrices and read conservation. |
+| `push-checks-up` | The poteto pyramid | When you correct the same mistake twice, turn the rule into a helper, lint rule, test or CI step instead of another line in `CLAUDE.md`. Also slims rule files that have grown too long. `pyramid_audit.py` scans rule files and suggests a layer for each rule. |
 | `fast-feedback` | Shorter feedback loops | Build a seeded, reproducible fixture that keeps known positives, plus one quick command. `make_fixture.py` downsamples FASTQ, TSV and BED. |
 | `loop-check` | Don't automate a bad loop | Before cron jobs, CI bots or big cohort runs, `loop_audit.py` rates a repo low-trust, high-trust or factory-ready, and the skill asks whether there's real demand. |
-| `skill-eval` | Prove a skill with an eval | A/B a skill with and without it, grade with a rubric, rerun when the model changes. Ships `ab_run.sh` and an example rubric. |
+| `skill-eval` | Prove a skill with an eval | A/B a skill or rule file, grade blind, and apply a keep-or-delete rule set in advance. Runs only when you type `/loop-first:skill-eval`. Ships `ab_run.sh`, `ablation.py` and an example rubric. |
 
-Together the five descriptions add about 370 tokens to every conversation. That's why there are five skills and not twenty.
+Together the descriptions add about 380 tokens to every conversation, roughly the same as version 0.1.0 did with five skills, because `skill-eval` is now manual and costs nothing until you use it.
 
 Quick examples:
 
@@ -77,11 +78,13 @@ python3 loop-first/skills/push-checks-up/scripts/pyramid_audit.py .
 
 Invariants and the truth test together caught **27 of 30**, with no false alarms on the correct caller. The one bug neither caught, a support count one too low, slips through because the truth test checks which fusions were found, not how many reads support them. A check only catches what it checks.
 
-A 4,056-read fixture built with `make_fixture.py` ran about 37x faster than the 400,000-read dataset and gave the same verdict for all 11 versions of the caller. `loop_audit.py` placed three toy repos correctly. `pyramid_audit.py` found 19 of 22 rules in a hand-labelled `CLAUDE.md` and put 18 on the expected layer; its heuristics were deliberately left untuned to that file.
+A 4,056-read fixture built with `make_fixture.py` ran about 34x faster than the 400,000-read dataset and gave the same verdict for all 11 versions of the caller. `loop_audit.py` placed three toy repos correctly. `pyramid_audit.py` found 19 of 22 rules in a hand-labelled `CLAUDE.md` and put 18 on the expected layer; its heuristics were deliberately left untuned to that file.
 
-Rerun everything (about 30 seconds): `python3 benchmark/run_benchmark.py`
+Rerun everything (about 30 seconds): `python3 benchmark/run_benchmark.py`. Test the `skill-eval` scripts: `python3 -m unittest discover -s benchmark/tests`
 
 ### 2. Claude with and without the skills
+
+These runs measured version 0.1.0. The instructions added in 0.2.0, including `confirm-goal`, have not been measured yet.
 
 Twelve runs on the same model: three tasks (fix a hidden 3' breakpoint off-by-one, add a `--min-support` option, and a plain variable rename as the control), each done twice with the skills available and twice without.
 
@@ -170,13 +173,16 @@ benchmark/
   run_benchmark.py                deterministic benchmark (seeded bugs, fixtures, audits)
   fusion_mini/                    toy fusion caller and synthetic data generator
   agent_ab/                       agent A/B tasks, grader and results
+  tests/                          tests for the skill-eval scripts
   results/                        benchmark output
 docs/diagrams/                    diagrams used in this README
+docs/videos/                      notes on each source video, with fact-checks
 ```
 
 ## Credits and license
 
 - Ideas: Lauren Tan (@poteto) and Matt Palmer, from Matt Palmer's livestream "Software factories, the future of engineering, and mindset with Lauren Tan" (Dec 9, 2026), as summarised by [Semi AI Radar](https://www.youtube.com/watch?v=1eIWOiI2JzY). Quotes are short excerpts from the video's English subtitles, used for commentary. The diagrams are redrawn from the video's slides and whiteboards; any errors are this repo's, not the speakers'.
+- Ideas in 0.2.0: Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT), as presented by [Rayz調查中](https://www.youtube.com/watch?v=97VIVNElT_w). The skills here are written from scratch, not copied.
 - "Given enough eyeballs, all bugs are shallow": Eric S. Raymond, *The Cathedral and the Bazaar* (1999).
 - Plugin, scripts and benchmark were written with Claude Code.
 

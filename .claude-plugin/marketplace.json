@@ -8,8 +8,8 @@
     {
       "name": "loop-first",
       "source": "./loop-first",
-      "description": "Fix the loop before you automate it: invariant checks, fast fixtures, rule audits, loop-readiness audits and skill evals. Tuned for bioinformatics pipelines.",
-      "version": "0.1.0",
+      "description": "Fix the loop before you automate it: confirm the goal, invariant checks, fast fixtures, rule audits, loop-readiness audits and skill evals. Tuned for bioinformatics pipelines.",
+      "version": "0.2.0",
       "license": "MIT"
     }
   ]

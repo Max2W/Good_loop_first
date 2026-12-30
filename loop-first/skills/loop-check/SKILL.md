@@ -9,6 +9,9 @@ A software factory is "an automated trigger that kicks off some kind of loop". I
 loop needs a human to catch every mistake, automating it just produces "a thousand pull
 requests that are all crap" and wasted tokens. Fix the loop first.
 
+Unattended runs also need a finish line a script can check and a rule for when to stop. If
+either is missing, use `confirm-goal` first.
+
 ## Steps
 
 1. **Place the loop on the ladder.**

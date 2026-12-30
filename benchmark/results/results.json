@@ -208,10 +208,10 @@
   "fast_feedback": {
     "full_reads": 400000,
     "fixture_reads": 4056,
-    "full_seconds": 1.27,
-    "fixture_seconds": 0.035,
-    "make_fixture_seconds": 0.26,
-    "speedup": 36.8,
+    "full_seconds": 1.16,
+    "fixture_seconds": 0.034,
+    "make_fixture_seconds": 0.23,
+    "speedup": 33.9,
     "fixture_deterministic": true,
     "same_verdicts_as_full": {
       "clean": true,
@@ -438,5 +438,6 @@
     ],
     "claude_md_tokens_est": 325
   },
-  "plugin_description_tokens_est": 369
+  "plugin_skills": 6,
+  "plugin_description_tokens_est": 383
 }
